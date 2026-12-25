@@ -1,0 +1,19 @@
+{
+  "name": "ShreeDesk Hub",
+  "short_name": "ShreeDesk Hub",
+  "description": "Personal Command Widget • Documents • Data • Decisions",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f9ff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./hub-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
